@@ -53,3 +53,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 ## AI coding
 
 - [Herdr](https://herdr.dev/): A native app for running coding agents, which keep working after you close it. Keeps many agent sessions in one place. `on my Mac`
+- [skills.sh](https://www.skills.sh/): A directory of skills for AI agents. Look here before writing a new skill.
