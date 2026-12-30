@@ -15,6 +15,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Terminal](#terminal)
 - [Hardware and making](#hardware-and-making)
 - [Phones and streaming](#phones-and-streaming)
+- [Launching and getting seen](#launching-and-getting-seen)
 
 ## Design inspiration
 
@@ -89,3 +90,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 
 - [scrcpy](https://github.com/Genymobile/scrcpy): Shows and controls an Android phone from the computer. For testing and recording Android apps. `on my Mac`
 - [Moonlight](https://moonlight-stream.org/): Streams games and a desktop from another PC. Pairs with Sunshine as the host. Puts a stronger machine on the MacBook screen. `on my Mac`
+
+## Launching and getting seen
+
+- [Uneed](https://www.uneed.best/): A daily launch board for new tools. A calmer place to launch than Product Hunt.
