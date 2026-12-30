@@ -16,6 +16,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Landing Love](https://www.landing.love/): Animated landing pages, with full-page video recordings. Shows how a page moves, which a screenshot can't.
 - [60fps](https://60fps.design/): Interactions from the best iOS apps, recorded and broken down frame by frame. Reference for motion in mobile apps.
 - [Minimal Gallery](https://minimal.gallery/): Hand-picked websites that stay simple. Closest gallery to a calm, serious, polished look.
+- [The Internet Designs](https://theinternetdesigns.com/): UI, motion, branding and logo work collected from X and Pinterest. The good posts without the scrolling. `hidden gem`
 
 ## Launch videos and motion
 
