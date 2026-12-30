@@ -94,3 +94,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 ## Launching and getting seen
 
 - [Uneed](https://www.uneed.best/): A daily launch board for new tools. A calmer place to launch than Product Hunt.
+- [DevHunt](https://devhunt.org/): A weekly launchpad and directory for developer tools. Free to list. Right crowd for an open source developer tool.
