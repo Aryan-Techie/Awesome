@@ -79,3 +79,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 ## Hardware and making
 
 - [iFixit Mako Driver Kit](https://www.ifixit.com/products/mako-driver-kit-64-precision-bits): Precision screwdriver with 64 bits. One kit for phones, laptops, controllers and keyboards.
+- [Pinecil](https://pine64.org/devices/pinecil/): Small smart soldering iron with open firmware. Runs from USB-C. A real iron that fits in a hackathon bag.
