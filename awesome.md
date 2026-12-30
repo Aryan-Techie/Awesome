@@ -46,3 +46,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Fontshare](https://www.fontshare.com/): Free, quality fonts from the Indian Type Foundry. Distinct type at no cost.
 - [Uncut](https://uncut.wtf/): A catalogue of open source contemporary typefaces. Typefaces that are not on every other landing page. `hidden gem`
 - [OKLCH Picker](https://oklch.com/): Colour picker and converter for OKLCH. Even steps of lightness, so dark themes stay readable.
+- [macOSicons](https://macosicons.com/): More than 30,000 free macOS app icons, as ICNS and PNG. Real app icons for product shots, never drawn stand-ins. `hidden gem`
