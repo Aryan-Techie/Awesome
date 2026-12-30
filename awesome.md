@@ -7,7 +7,12 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 ## Contents
 
 - [Design inspiration](#design-inspiration)
+- [Launch videos and motion](#launch-videos-and-motion)
 
 ## Design inspiration
 
 - [Recent](https://recent.design/): A running feed of the best new design work on the internet. First stop before starting a new landing page.
+
+## Launch videos and motion
+
+- [Showreel](https://showreel.design/): Curated motion design showreels, launch videos and logo animations, updated weekly. Whole reels to study before making a launch film.
