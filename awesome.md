@@ -15,6 +15,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Design Spells](https://designspells.com/): Micro-interactions, easter eggs and small details from real products. One good detail makes an app feel cared for.
 - [Landing Love](https://www.landing.love/): Animated landing pages, with full-page video recordings. Shows how a page moves, which a screenshot can't.
 - [60fps](https://60fps.design/): Interactions from the best iOS apps, recorded and broken down frame by frame. Reference for motion in mobile apps.
+- [Minimal Gallery](https://minimal.gallery/): Hand-picked websites that stay simple. Closest gallery to a calm, serious, polished look.
 
 ## Launch videos and motion
 
