@@ -9,6 +9,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Design inspiration](#design-inspiration)
 - [Launch videos and motion](#launch-videos-and-motion)
 - [Design engineering](#design-engineering)
+- [Assets: type, colour, icons, sound](#assets-type-colour-icons-sound)
 
 ## Design inspiration
 
@@ -39,3 +40,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Paper Shaders](https://shaders.paper.design/): Fast shaders with zero dependencies, as React components or GLSL. Depth and texture for a hero section, without Three.js.
 - [Once UI](https://once-ui.com/): Open source design system for React and Next.js, with rules a coding agent can follow. A good fit for my Next.js sites.
 - [Impeccable](https://impeccable.style/): A design skill for coding agents that removes the generated look and checks the result. Installed as a skill. Keeps AI slop out of my pages. `on my Mac`
+
+## Assets: type, colour, icons, sound
+
+- [Fontshare](https://www.fontshare.com/): Free, quality fonts from the Indian Type Foundry. Distinct type at no cost.
