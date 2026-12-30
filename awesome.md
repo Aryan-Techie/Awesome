@@ -11,6 +11,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Design engineering](#design-engineering)
 - [Assets: type, colour, icons, sound](#assets-type-colour-icons-sound)
 - [AI coding](#ai-coding)
+- [Mac apps](#mac-apps)
 
 ## Design inspiration
 
@@ -56,3 +57,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [skills.sh](https://www.skills.sh/): A directory of skills for AI agents. Look here before writing a new skill.
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp): Gives a coding agent the real DevTools: console, network, performance, screenshots. The agent sees the page it just changed. `on my Mac`
 - [Caveman](https://github.com/JuliusBrussee/caveman): A skill that makes coding agents answer in far fewer words. My always-on plugin. Less to read, fewer tokens. `on my Mac`
+
+## Mac apps
+
+- [Raycast Store](https://www.raycast.com/store): Free extensions for Raycast, built by its community. Raycast is one of my most used apps. Check here before installing another utility. `on my Mac`
