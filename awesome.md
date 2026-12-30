@@ -13,6 +13,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 
 - [Recent](https://recent.design/): A running feed of the best new design work on the internet. First stop before starting a new landing page.
 - [Design Spells](https://designspells.com/): Micro-interactions, easter eggs and small details from real products. One good detail makes an app feel cared for.
+- [Landing Love](https://www.landing.love/): Animated landing pages, with full-page video recordings. Shows how a page moves, which a screenshot can't.
 
 ## Launch videos and motion
 
