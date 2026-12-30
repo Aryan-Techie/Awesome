@@ -61,3 +61,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 ## Mac apps
 
 - [Raycast Store](https://www.raycast.com/store): Free extensions for Raycast, built by its community. Raycast is one of my most used apps. Check here before installing another utility. `on my Mac`
+- [Shottr](https://shottr.cc/): Small screenshot app with scrolling capture, OCR, annotation and measuring. One app for bug reports, README pictures and pixel checks. `on my Mac`
