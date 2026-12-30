@@ -14,6 +14,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Mac apps](#mac-apps)
 - [Terminal](#terminal)
 - [Hardware and making](#hardware-and-making)
+- [Phones and streaming](#phones-and-streaming)
 
 ## Design inspiration
 
@@ -83,3 +84,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [POWER-Z KM003C](https://www.chargerlab.com/category/power-z/power-z-km003c-km002c/): USB-C tester that shows voltage, current and charging protocols. Finds the bad cable or charger behind a phone that stays plugged in all day. `hidden gem`
 - [uhubctl](https://github.com/mvp/uhubctl): Switches power per port on supported USB hubs. Its README lists the hubs that work. Can cut charging to a desk phone from a script. Read the list before buying a hub. `on my Mac` `hidden gem`
 - [Wokwi](https://wokwi.com/): Simulator for ESP32, Arduino, STM32 and Raspberry Pi Pico in the browser. Test the firmware before the board arrives.
+
+## Phones and streaming
+
+- [scrcpy](https://github.com/Genymobile/scrcpy): Shows and controls an Android phone from the computer. For testing and recording Android apps. `on my Mac`
