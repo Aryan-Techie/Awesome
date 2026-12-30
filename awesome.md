@@ -12,6 +12,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Assets: type, colour, icons, sound](#assets-type-colour-icons-sound)
 - [AI coding](#ai-coding)
 - [Mac apps](#mac-apps)
+- [Terminal](#terminal)
 
 ## Design inspiration
 
@@ -67,3 +68,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [BetterDisplay](https://github.com/waydabber/BetterDisplay): HiDPI scaling, brightness and DDC control for external displays. Makes text sharp on a desk monitor next to a MacBook. `on my Mac`
 - [Karabiner Rules](https://ke-complex-modifications.pqrs.org/): Ready-made Karabiner-Elements rules from the community. Import a rule instead of writing JSON. `on my Mac`
 - [Mole](https://github.com/tw93/Mole): Open source cleaner for the Mac, as a command line tool and an app. Frees disk space after months of builds and renders. `on my Mac`
+
+## Terminal
+
+- [Ghostty](https://ghostty.org/): Fast terminal with a native interface and GPU acceleration. The most opened app on this Mac. `on my Mac`
