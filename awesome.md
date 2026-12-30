@@ -54,3 +54,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 
 - [Herdr](https://herdr.dev/): A native app for running coding agents, which keep working after you close it. Keeps many agent sessions in one place. `on my Mac`
 - [skills.sh](https://www.skills.sh/): A directory of skills for AI agents. Look here before writing a new skill.
+- [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp): Gives a coding agent the real DevTools: console, network, performance, screenshots. The agent sees the page it just changed. `on my Mac`
