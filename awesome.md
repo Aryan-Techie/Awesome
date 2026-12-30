@@ -28,3 +28,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Eyecandy](https://eyecannndy.com/): A library of visual techniques in GIFs: masking, quick cuts, datamosh and many more. Gives a name to the effect you have in mind, so you can ask for it. `hidden gem`
 - [Art of the Title](https://www.artofthetitle.com/): An archive of film and TV title sequences. Better references for type in motion than other launch videos. `hidden gem`
 - [HyperFrames](https://github.com/heygen-com/hyperframes): Write HTML, render MP4. Made to be driven by Claude Code or Codex. Already the base of my film skills. `on my Mac`
+- [Cap](https://cap.so/): Free, open source screen recorder with sharing links, editing and 4K export. Product demos without a Screen Studio subscription.
