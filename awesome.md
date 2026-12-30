@@ -82,3 +82,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Pinecil](https://pine64.org/devices/pinecil/): Small smart soldering iron with open firmware. Runs from USB-C. A real iron that fits in a hackathon bag.
 - [POWER-Z KM003C](https://www.chargerlab.com/category/power-z/power-z-km003c-km002c/): USB-C tester that shows voltage, current and charging protocols. Finds the bad cable or charger behind a phone that stays plugged in all day. `hidden gem`
 - [uhubctl](https://github.com/mvp/uhubctl): Switches power per port on supported USB hubs. Its README lists the hubs that work. Can cut charging to a desk phone from a script. Read the list before buying a hub. `on my Mac` `hidden gem`
+- [Wokwi](https://wokwi.com/): Simulator for ESP32, Arduino, STM32 and Raspberry Pi Pico in the browser. Test the firmware before the board arrives.
