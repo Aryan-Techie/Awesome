@@ -34,3 +34,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 ## Design engineering
 
 - [Devouring Details](https://devouringdetails.com/): An interactive reference manual for interaction design. Explains why an interaction feels right.
+- [animations.dev](https://animations.dev/): A course by Emil Kowalski on easing, springs, CSS animations and Framer Motion. The theory behind good web motion, with practice.
