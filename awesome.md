@@ -44,3 +44,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 ## Assets: type, colour, icons, sound
 
 - [Fontshare](https://www.fontshare.com/): Free, quality fonts from the Indian Type Foundry. Distinct type at no cost.
+- [Uncut](https://uncut.wtf/): A catalogue of open source contemporary typefaces. Typefaces that are not on every other landing page. `hidden gem`
