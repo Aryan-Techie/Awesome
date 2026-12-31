@@ -18,6 +18,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Minimal Gallery](https://minimal.gallery/): Hand-picked websites that stay simple. Closest gallery to a calm, serious, polished look.
 - [The Internet Designs](https://theinternetdesigns.com/): UI, motion, branding and logo work collected from X and Pinterest. The good posts without the scrolling. `hidden gem`
 - [Navbar Gallery](https://www.navbar.gallery/): Real navbars from live sites, on desktop and mobile, with the menu open. Answers one narrow question very well. `hidden gem`
+- [Logosystem](https://logosystem.co/): A free library of logos, wordmarks and animated logos, with filters for style, shape and industry. For naming and branding a new product. `hidden gem`
 
 ## Launch videos and motion
 
