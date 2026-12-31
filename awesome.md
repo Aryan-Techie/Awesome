@@ -64,3 +64,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Shottr](https://shottr.cc/): Small screenshot app with scrolling capture, OCR, annotation and measuring. One app for bug reports, README pictures and pixel checks. `on my Mac`
 - [Antinote](https://antinote.io/): A scratchpad on a hotkey, with inline maths and unit conversion. For notes that only need to live for an hour. `on my Mac` `hidden gem`
 - [Blip](https://blip.net/): Sends files of any size to people and devices, across platforms. Moves big video files between the Mac, phone and laptop. `on my Mac` `hidden gem`
+- [BetterDisplay](https://github.com/waydabber/BetterDisplay): HiDPI scaling, brightness and DDC control for external displays. Makes text sharp on a desk monitor next to a MacBook. `on my Mac`
