@@ -24,3 +24,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 
 - [Showreel](https://showreel.design/): Curated motion design showreels, launch videos and logo animations, updated weekly. Whole reels to study before making a launch film.
 - [Startup Launch Videos](https://www.startuplaunchvideos.com/): Startup launch videos, sorted by category, style, traction and format. Find films for a similar product before writing a script.
+- [Revid Launch Video Library](https://www.revid.ai/launch-videos): Launch films from AI labs and SaaS startups, each broken down: how it opens and what to copy. The breakdowns help more than the videos alone. `hidden gem`
