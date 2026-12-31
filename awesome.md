@@ -26,3 +26,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 - [Startup Launch Videos](https://www.startuplaunchvideos.com/): Startup launch videos, sorted by category, style, traction and format. Find films for a similar product before writing a script.
 - [Revid Launch Video Library](https://www.revid.ai/launch-videos): Launch films from AI labs and SaaS startups, each broken down: how it opens and what to copy. The breakdowns help more than the videos alone. `hidden gem`
 - [Eyecandy](https://eyecannndy.com/): A library of visual techniques in GIFs: masking, quick cuts, datamosh and many more. Gives a name to the effect you have in mind, so you can ask for it. `hidden gem`
+- [Art of the Title](https://www.artofthetitle.com/): An archive of film and TV title sequences. Better references for type in motion than other launch videos. `hidden gem`
