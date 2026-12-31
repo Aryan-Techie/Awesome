@@ -73,3 +73,4 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 
 - [Ghostty](https://ghostty.org/): Fast terminal with a native interface and GPU acceleration. The most opened app on this Mac. `on my Mac`
 - [Atuin](https://atuin.sh/): Searchable shell history that also covers coding agent sessions. Finds the command, or the agent chat, from last month. `on my Mac`
+- [VHS](https://github.com/charmbracelet/vhs): Records terminal demos from a script. README GIFs that can be rendered again after every release. `hidden gem`
