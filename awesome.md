@@ -12,6 +12,7 @@ The best websites, tools, plugins and hardware for the way I work: building prod
 ## Design inspiration
 
 - [Recent](https://recent.design/): A running feed of the best new design work on the internet. First stop before starting a new landing page.
+- [Design Spells](https://designspells.com/): Micro-interactions, easter eggs and small details from real products. One good detail makes an app feel cared for.
 
 ## Launch videos and motion
 
